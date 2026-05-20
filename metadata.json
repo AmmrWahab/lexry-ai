@@ -1,0 +1,6 @@
+{
+  "name": "Lexry AI",
+  "description": "Premium custom AI agents and chatbots built, trained, and deployed specifically for your business channels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
